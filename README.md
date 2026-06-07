@@ -211,7 +211,6 @@ Customer-Sales-Data-Analysis-and-BI-Insights/
 
 **Piyush Sonker**
 
-Aspiring Data Analyst | SQL | Python | Power BI | PostgreSQL
 
 ---
 
